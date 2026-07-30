@@ -1,0 +1,355 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lal Singh Dharmi — Full Stack Developer &amp; Cybersecurity Researcher</title>
+  <meta name="description" content="Portfolio of Lal Singh Dharmi — Full Stack Developer and Cybersecurity Researcher. Top 1% TryHackMe learner building secure, high-performance digital experiences." />
+  <meta name="keywords" content="Lal Singh Dharmi, cybersecurity, full stack developer, TryHackMe, penetration testing, portfolio" />
+  <meta name="author" content="Lal Singh Dharmi" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Lal Singh Dharmi — Full Stack Developer & Cybersecurity Researcher" />
+  <meta property="og:description" content="Building secure digital experiences. Top 1% TryHackMe learner, full stack developer, cybersecurity researcher." />
+  <meta property="og:image" content="/icons/og-cover.svg" />
+  <meta property="og:url" content="https://lalsinghdharmi.dev/" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Lal Singh Dharmi — Full Stack Developer & Cybersecurity Researcher" />
+  <meta name="twitter:description" content="Building secure digital experiences. Top 1% TryHackMe learner." />
+  <meta name="twitter:image" content="/icons/og-cover.svg" />
+
+  <link rel="icon" type="image/svg+xml" href="/icons/favicon.svg" />
+  <link rel="canonical" href="https://lalsinghdharmi.dev/" />
+
+  <!-- Structured data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Lal Singh Dharmi",
+    "jobTitle": "Full Stack Developer & Cybersecurity Researcher",
+    "url": "https://lalsinghdharmi.dev/",
+    "sameAs": [
+      "https://github.com/lalsingh58",
+      "https://tryhackme.com/p/lalsingh503511",
+      "https://www.linkedin.com/in/lal-singh-dharmi-792679284/"
+    ]
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===================== PRELOADER ===================== -->
+  <div id="preloader" aria-hidden="true">
+    <canvas id="preloader-canvas"></canvas>
+    <div class="preloader-content">
+      <div class="preloader-logo">
+        <svg viewBox="0 0 100 100" width="72" height="72">
+          <polygon points="50,4 92,24 92,60 50,96 8,60 8,24" class="logo-shield" />
+          <polygon points="50,20 78,33 78,58 50,80 22,58 22,33" class="logo-shield-inner" />
+        </svg>
+      </div>
+      <div class="preloader-status" id="preloader-status">Initializing Secure System...</div>
+      <div class="preloader-bar-track">
+        <div class="preloader-bar-fill" id="preloader-bar-fill"></div>
+      </div>
+      <div class="preloader-percent" id="preloader-percent">0%</div>
+      <div class="preloader-binary" id="preloader-binary" aria-hidden="true"></div>
+    </div>
+  </div>
+
+  <!-- ===================== CUSTOM CURSOR ===================== -->
+  <div class="cursor-dot" id="cursor-dot"></div>
+  <div class="cursor-ring" id="cursor-ring"></div>
+
+  <!-- ===================== SCANLINES / VIGNETTE OVERLAY ===================== -->
+  <div class="scanlines" aria-hidden="true"></div>
+  <div class="vignette" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <header class="navbar" id="navbar">
+    <a href="#home" class="nav-brand">
+      <span class="brand-bracket">&lt;</span>LSD<span class="brand-bracket">/&gt;</span>
+    </a>
+    <nav class="nav-links" id="nav-links">
+      <a href="#home" class="nav-link active" data-section="home">Home</a>
+      <a href="#about" class="nav-link" data-section="about">About</a>
+      <a href="#skills" class="nav-link" data-section="skills">Skills</a>
+      <a href="#arsenal" class="nav-link" data-section="arsenal">Cyber Arsenal</a>
+      <a href="#projects" class="nav-link" data-section="projects">Projects</a>
+      <a href="#journey" class="nav-link" data-section="journey">Journey</a>
+      <a href="#education" class="nav-link" data-section="education">Education</a>
+      <a href="#achievements" class="nav-link" data-section="achievements">Achievements</a>
+      <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+    </nav>
+    <div class="nav-status">
+      <span class="status-dot"></span>
+      <span class="status-text">SYSTEM ONLINE</span>
+    </div>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main id="main-content">
+
+    <!-- ===================== HERO ===================== -->
+    <section class="section hero" id="home">
+      <canvas id="hero-canvas"></canvas>
+      <div class="hero-hud" aria-hidden="true">
+        <div class="hud-corner hud-tl"></div>
+        <div class="hud-corner hud-tr"></div>
+        <div class="hud-corner hud-bl"></div>
+        <div class="hud-corner hud-br"></div>
+        <div class="hud-label hud-label-left">SOC&nbsp;// SECURE&nbsp;CHANNEL</div>
+        <div class="hud-label hud-label-right">LAT 13.04°N&nbsp; LON 80.14°E</div>
+      </div>
+
+      <div class="hero-content">
+        <p class="hero-eyebrow reveal-line">Hello, I'm</p>
+        <h1 class="hero-name reveal-line">
+          <span class="glitch" data-text="Lal Singh Dharmi">Lal Singh Dharmi</span>
+        </h1>
+        <div class="hero-roles reveal-line">
+          <span id="typed-role" class="typed-role"></span><span class="typed-cursor">_</span>
+        </div>
+        <p class="hero-tagline reveal-line">Building Secure Digital Experiences</p>
+
+        <div class="hero-actions reveal-line">
+          <a href="/Lal_Singh_Dharmi_Resume.pdf" download class="btn btn-primary magnetic">
+            <span>Download Resume</span>
+          </a>
+          <a href="#projects" class="btn btn-outline magnetic">
+            <span>View Projects</span>
+          </a>
+          <a href="#contact" class="btn btn-ghost magnetic">
+            <span>Let's Connect</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="scroll-indicator" aria-hidden="true">
+        <span>SCROLL TO EXPLORE</span>
+        <div class="scroll-line"><div class="scroll-dot"></div></div>
+      </div>
+    </section>
+
+    <!-- ===================== ABOUT ===================== -->
+    <section class="section about" id="about">
+      <div class="section-heading">
+        <span class="section-index">01</span>
+        <h2>About Me</h2>
+        <p class="section-sub">A quick systems check.</p>
+      </div>
+
+      <div class="about-grid">
+        <div class="terminal-window" id="about-terminal">
+          <div class="terminal-titlebar">
+            <span class="dot dot-red"></span><span class="dot dot-yellow"></span><span class="dot dot-green"></span>
+            <span class="terminal-title">lal@secure-shell:~</span>
+          </div>
+          <div class="terminal-body" id="terminal-body">
+            <!-- populated by about.js -->
+          </div>
+        </div>
+
+        <div class="about-copy">
+          <p class="about-lede">
+            Passionate Full Stack Developer with a strong interest in cybersecurity, secure application
+            development, penetration testing, SOC operations, cloud security, and threat detection.
+          </p>
+          <p>
+            I enjoy solving hands-on labs, building real-world projects, and continuously learning new
+            technologies to become a world-class cybersecurity professional. My mission is to build secure,
+            scalable, high-performance applications while mastering offensive and defensive cybersecurity.
+          </p>
+          <ul class="about-badges">
+            <li>🏆 Top 1% TryHackMe</li>
+            <li>🧠 250+ TryHackMe Labs Completed</li>
+            <li>🎖 Secretary of Hindi Department</li>
+            <li>🎖 NCC Cadet</li>
+            <li>🏐 Kabaddi Player</li>
+            <li>🏅 Hindi Topper</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== TECH STACK ===================== -->
+    <section class="section techstack" id="skills">
+      <div class="section-heading">
+        <span class="section-index">02</span>
+        <h2>Tech Stack</h2>
+        <p class="section-sub">The modules powering every build.</p>
+      </div>
+
+      <div class="stack-groups" id="stack-groups"><!-- populated by techstack.js --></div>
+    </section>
+
+    <!-- ===================== CYBER ARSENAL ===================== -->
+    <section class="section arsenal" id="arsenal">
+      <div class="section-heading">
+        <span class="section-index">03</span>
+        <h2>Cyber Arsenal</h2>
+        <p class="section-sub">Offensive &amp; defensive capability dashboard.</p>
+      </div>
+
+      <div class="arsenal-counters">
+        <div class="counter-card">
+          <div class="counter-value" data-suffix="%" data-target="99" id="counter-top">0</div>
+          <div class="counter-label">Top&nbsp;1% Percentile<br/>TryHackMe</div>
+        </div>
+        <div class="counter-card">
+          <div class="counter-value" data-target="250" data-suffix="+" id="counter-labs">0</div>
+          <div class="counter-label">Labs Completed<br/>Hands-on Practice</div>
+        </div>
+        <div class="counter-card">
+          <div class="counter-value" data-target="16" id="counter-domains">0</div>
+          <div class="counter-label">Security Domains<br/>Covered</div>
+        </div>
+      </div>
+
+      <div class="arsenal-main">
+        <div class="arsenal-cards" id="arsenal-cards"><!-- populated by arsenal.js --></div>
+
+        <div class="arsenal-radar-block">
+          <div class="radar" id="radar">
+            <svg viewBox="0 0 200 200" class="radar-svg">
+              <circle cx="100" cy="100" r="90" class="radar-ring" />
+              <circle cx="100" cy="100" r="60" class="radar-ring" />
+              <circle cx="100" cy="100" r="30" class="radar-ring" />
+              <line x1="10" y1="100" x2="190" y2="100" class="radar-cross" />
+              <line x1="100" y1="10" x2="100" y2="190" class="radar-cross" />
+              <g id="radar-blips"></g>
+            </svg>
+            <div class="radar-sweep"></div>
+          </div>
+          <div class="console-log" id="console-log"><!-- populated by arsenal.js --></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PROJECTS ===================== -->
+    <section class="section projects" id="projects">
+      <div class="section-heading">
+        <span class="section-index">04</span>
+        <h2>Projects</h2>
+        <p class="section-sub">Selected builds, deployed and battle-tested.</p>
+      </div>
+
+      <div class="projects-grid" id="projects-grid"><!-- populated by projects.js --></div>
+    </section>
+
+    <!-- ===================== JOURNEY (EXPERIENCE) ===================== -->
+    <section class="section journey" id="journey">
+      <div class="section-heading">
+        <span class="section-index">05</span>
+        <h2>Journey</h2>
+        <p class="section-sub">The path from first script to security researcher.</p>
+      </div>
+      <div class="timeline" id="journey-timeline"><!-- populated by timeline.js --></div>
+    </section>
+
+    <!-- ===================== EDUCATION ===================== -->
+    <section class="section education" id="education">
+      <div class="section-heading">
+        <span class="section-index">06</span>
+        <h2>Education</h2>
+        <p class="section-sub">Academic checkpoints along the way.</p>
+      </div>
+      <div class="timeline timeline-vertical" id="education-timeline"><!-- populated by timeline.js --></div>
+    </section>
+
+    <!-- ===================== ACHIEVEMENTS ===================== -->
+    <section class="section achievements" id="achievements">
+      <div class="section-heading">
+        <span class="section-index">07</span>
+        <h2>Achievements</h2>
+        <p class="section-sub">Trophy room.</p>
+      </div>
+      <div class="trophy-grid" id="trophy-grid"><!-- populated by achievements.js --></div>
+    </section>
+
+    <!-- ===================== CONTACT ===================== -->
+    <section class="section contact" id="contact">
+      <div class="section-heading">
+        <span class="section-index">08</span>
+        <h2>Contact</h2>
+        <p class="section-sub">Open a secure channel.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-terminal">
+          <div class="terminal-window">
+            <div class="terminal-titlebar">
+              <span class="dot dot-red"></span><span class="dot dot-yellow"></span><span class="dot dot-green"></span>
+              <span class="terminal-title">secure-transmit.sh</span>
+            </div>
+            <form class="terminal-body contact-form" id="contact-form">
+              <label class="form-line">
+                <span class="prompt">name&gt;</span>
+                <input type="text" name="name" required autocomplete="off" />
+              </label>
+              <label class="form-line">
+                <span class="prompt">email&gt;</span>
+                <input type="email" name="email" required autocomplete="off" />
+              </label>
+              <label class="form-line form-line-area">
+                <span class="prompt">message&gt;</span>
+                <textarea name="message" rows="4" required></textarea>
+              </label>
+              <button type="submit" class="btn btn-primary" id="contact-submit">
+                <span>Encrypt &amp; Send</span>
+              </button>
+              <div class="form-log" id="form-log"></div>
+            </form>
+          </div>
+        </div>
+
+        <div class="contact-info">
+          <a class="contact-card" href="mailto:lalsinghdharmi@example.com">
+            <span class="contact-label">Email</span>
+            <span class="contact-value">lalsinghdharmi@example.com</span>
+          </a>
+          <a class="contact-card" href="https://github.com/lalsingh58" target="_blank" rel="noopener noreferrer">
+            <span class="contact-label">GitHub</span>
+            <span class="contact-value">github.com/lalsingh58</span>
+          </a>
+          <a class="contact-card" href="https://tryhackme.com/p/lalsingh503511" target="_blank" rel="noopener noreferrer">
+            <span class="contact-label">TryHackMe</span>
+            <span class="contact-value">tryhackme.com/p/lalsingh503511</span>
+          </a>
+          <a class="contact-card" href="https://www.linkedin.com/in/lal-singh-dharmi-792679284/" target="_blank" rel="noopener noreferrer">
+            <span class="contact-label">LinkedIn</span>
+            <span class="contact-value">in/lal-singh-dharmi</span>
+          </a>
+          <div class="contact-card contact-card-static">
+            <span class="contact-label">Location</span>
+            <span class="contact-value">Chennai, Tamil Nadu, India</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="footer-grid-bg" aria-hidden="true"></div>
+    <p class="footer-designed">Designed &amp; Developed by</p>
+    <h3 class="footer-name glitch" data-text="Lal Singh Dharmi">Lal Singh Dharmi</h3>
+    <p class="footer-role">Full Stack Developer · Cybersecurity Researcher</p>
+    <p class="footer-copy">&copy; <span id="footer-year"></span> Lal Singh Dharmi. All systems secured.</p>
+  </footer>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

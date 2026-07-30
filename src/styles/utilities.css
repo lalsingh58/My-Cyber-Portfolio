@@ -1,0 +1,21 @@
+.reveal-line {
+  opacity: 0;
+  transform: translateY(24px);
+}
+
+.reveal-up {
+  opacity: 0;
+  transform: translateY(40px);
+}
+
+.reveal-fade {
+  opacity: 0;
+}
+
+/* Sections fade in with GSAP; provide no-js fallback */
+.no-js .reveal-line,
+.no-js .reveal-up,
+.no-js .reveal-fade {
+  opacity: 1;
+  transform: none;
+}

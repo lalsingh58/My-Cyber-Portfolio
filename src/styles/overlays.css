@@ -1,0 +1,170 @@
+/* ===== Scanlines / Vignette / Grain ===== */
+.scanlines {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 9990;
+  background: repeating-linear-gradient(
+    to bottom,
+    rgba(255, 255, 255, 0.018) 0px,
+    rgba(255, 255, 255, 0.018) 1px,
+    transparent 1px,
+    transparent 3px
+  );
+  mix-blend-mode: overlay;
+}
+
+.vignette {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 9989;
+  background: radial-gradient(ellipse at center, transparent 45%, rgba(2, 4, 12, 0.65) 100%);
+}
+
+.grain {
+  position: fixed;
+  inset: -50%;
+  width: 200%;
+  height: 200%;
+  pointer-events: none;
+  z-index: 9988;
+  opacity: 0.03;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  animation: grain-shift 1.2s steps(4) infinite;
+}
+
+@keyframes grain-shift {
+  0%, 100% { transform: translate(0, 0); }
+  25% { transform: translate(-2%, 2%); }
+  50% { transform: translate(2%, -1%); }
+  75% { transform: translate(-1%, -2%); }
+}
+
+/* ===== Custom Cursor ===== */
+.cursor-dot, .cursor-ring {
+  position: fixed;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+  z-index: 10000;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  will-change: transform;
+}
+
+.cursor-dot {
+  width: 6px;
+  height: 6px;
+  background: var(--cyber-cyan);
+  box-shadow: 0 0 8px var(--cyber-cyan), 0 0 16px var(--cyber-cyan);
+}
+
+.cursor-ring {
+  width: 34px;
+  height: 34px;
+  border: 1px solid var(--neon-blue);
+  box-shadow: 0 0 12px rgba(0, 229, 255, 0.35);
+  transition: width 0.25s var(--ease-out), height 0.25s var(--ease-out), border-color 0.25s, background 0.25s;
+}
+
+.cursor-ring.is-hover {
+  width: 56px;
+  height: 56px;
+  background: rgba(0, 229, 255, 0.08);
+  border-color: var(--cyber-cyan);
+}
+
+.cursor-ring.is-click {
+  width: 24px;
+  height: 24px;
+  background: rgba(0, 255, 255, 0.25);
+}
+
+/* ===== Preloader ===== */
+#preloader {
+  position: fixed;
+  inset: 0;
+  z-index: 20000;
+  background: var(--bg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#preloader-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.preloader-content {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.1rem;
+  width: min(420px, 86vw);
+}
+
+.preloader-logo svg { display: block; filter: drop-shadow(0 0 14px rgba(0,229,255,0.6)); }
+.logo-shield { fill: none; stroke: var(--neon-blue); stroke-width: 1.5; animation: shield-spin 6s linear infinite; transform-origin: 50px 50px; }
+.logo-shield-inner { fill: rgba(0,229,255,0.08); stroke: var(--cyber-cyan); stroke-width: 1; animation: shield-spin-rev 4s linear infinite; transform-origin: 50px 50px; }
+
+@keyframes shield-spin { to { transform: rotate(360deg); } }
+@keyframes shield-spin-rev { to { transform: rotate(-360deg); } }
+
+.preloader-status {
+  font-family: var(--font-mono);
+  color: var(--cyber-cyan);
+  font-size: 0.85rem;
+  letter-spacing: 0.08em;
+  min-height: 1.2em;
+}
+
+.preloader-bar-track {
+  width: 100%;
+  height: 2px;
+  background: rgba(166,177,194,0.15);
+  position: relative;
+  overflow: hidden;
+}
+
+.preloader-bar-fill {
+  position: absolute;
+  left: 0; top: 0; bottom: 0;
+  width: 0%;
+  background: linear-gradient(90deg, var(--neon-blue), var(--cyber-cyan));
+  box-shadow: 0 0 10px var(--cyber-cyan);
+}
+
+.preloader-percent {
+  font-family: var(--font-mono);
+  color: var(--gray);
+  font-size: 0.75rem;
+  letter-spacing: 0.15em;
+}
+
+.preloader-binary {
+  position: absolute;
+  bottom: 6%;
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  color: rgba(0,229,255,0.18);
+  letter-spacing: 0.2em;
+  width: 90%;
+  text-align: center;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+#preloader.is-done {
+  animation: preloader-out 0.9s var(--ease-out) forwards;
+}
+
+@keyframes preloader-out {
+  0% { opacity: 1; }
+  100% { opacity: 0; visibility: hidden; }
+}
